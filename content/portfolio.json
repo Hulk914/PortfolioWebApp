@@ -3343,6 +3343,178 @@
       ]
     },
     {
+      "id": "custom-mcp-server-langchain-agent",
+      "slug": "custom-mcp-server-langchain-agent",
+      "groupId": "ai-projects",
+      "titleId": "custom-mcp-agent-title",
+      "title": "Custom MCP Server & LangChain Agent",
+      "eyebrow": "Agentic AI",
+      "kind": "Learning Project",
+      "statusDot": false,
+      "summary": "A Python demo that exposes custom math tools through an MCP server and connects them to a LangChain agent powered by Google Gemini.",
+      "technologies": [
+        "Python",
+        "Model Context Protocol (MCP)",
+        "FastMCP",
+        "LangChain",
+        "Google Gemini",
+        "asyncio"
+      ],
+      "links": [
+        {
+          "label": "View on GitHub",
+          "url": "https://github.com/Hulk914/mcp-server-client",
+          "external": true
+        }
+      ],
+      "detailClass": "project-card agent-card",
+      "details": [
+        {
+          "tag": "section",
+          "className": "workflow agent-implementation",
+          "labelledBy": "custom-mcp-highlights-title",
+          "children": [
+            {
+              "tag": "h5",
+              "id": "custom-mcp-highlights-title",
+              "children": [
+                {
+                  "text": "Implementation highlights"
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "className": "summary-highlights",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "text": "Exposed typed addition and multiplication tools using FastMCP from the official MCP Python SDK."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "text": "Connected a Python client over stdio and adapted MCP tools into callable LangChain tools."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "text": "Integrated Google Gemini so an agent can select and execute tools to answer questions."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "text": "Added API-key-free tool discovery, portable configuration, and reproducible dependencies with uv."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "section",
+          "className": "workflow agent-implementation",
+          "labelledBy": "custom-mcp-workflow-title",
+          "children": [
+            {
+              "tag": "h5",
+              "id": "custom-mcp-workflow-title",
+              "children": [
+                {
+                  "text": "Example workflow"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "className": "agent-description",
+              "children": [
+                {
+                  "text": "For “What is (2 + 2) * 3?”, the agent can call the math tools through MCP and use their results to answer."
+                }
+              ]
+            },
+            {
+              "tag": "ol",
+              "className": "agent-flow",
+              "label": "Illustrative MCP math tool workflow",
+              "children": [
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "text": "User question"
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "code",
+                      "children": [
+                        {
+                          "text": "add(2, 2)"
+                        }
+                      ]
+                    },
+                    {
+                      "text": " returns 4"
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "tag": "code",
+                      "children": [
+                        {
+                          "text": "multiply(4, 3)"
+                        }
+                      ]
+                    },
+                    {
+                      "text": " returns 12"
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "children": [
+                    {
+                      "text": "Answer: 12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "className": "agent-scope",
+              "children": [
+                {
+                  "text": "An educational command-line demo. The sequence is illustrative; Gemini chooses the actual tool calls. Tool discovery needs no API key; agent execution requires a Gemini API key."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "core-python-field-guide",
       "slug": "core-python-field-guide",
       "groupId": "python-projects",
