@@ -105,7 +105,7 @@
     {
       "id": "delivery-engineering-quality",
       "label": "Delivery & engineering quality",
-      "description": "Docker, CI/CD, Grafana, observability, pytest, Jest, Playwright, Claude Code, GitHub Copilot & AI-assisted PR gates."
+      "description": "AWS (Amazon Web Services), Docker, CI/CD, Grafana, observability, pytest, Jest, Playwright, Claude Code, GitHub Copilot & AI-assisted PR gates."
     }
   ],
   "experience": [
